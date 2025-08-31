@@ -1,0 +1,59 @@
+.header{
+    padding: 2% 0% 0% 2%;
+}
+
+.header-nav-lista-links{
+display: flex;
+justify-content: left;
+gap: 5%;
+list-style: none;
+}
+
+.links{
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    color: #1e90ff;
+}
+
+a:hover{
+color: #f5a623;
+}
+
+
+.lineas{
+    height: 3px;
+    width: 100%;
+    background-color: #f5a623;
+    border: none;
+}
+
+.titulo-con-lineas{
+    max-width: 800px;
+    margin: 0%;
+    text-align: center;
+    padding: 2% 0% 0% 2%;
+    font-size: 25px;
+    font-family: "Oswald", sans-serif;
+    color:#1e90ff ;
+}
+
+.main-lista{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    list-style: disc;
+    padding: 0%;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+.main-lista-formacion{
+    font-family: "Oswald", sans-serif
+    
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+}
