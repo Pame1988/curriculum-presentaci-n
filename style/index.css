@@ -1,74 +1,63 @@
 
-.body{
-    background-color: #fafafa;
-}
-
-.header{
-    padding: 2% 0% 0% 2%;
-}
-.header-nav-lista-links{
-    display: flex;
-    justify-content: left;
-    gap: 5%;
-    list-style: none;
-}
-
-.links{
-    text-decoration: none;
-    font-family: "Montserrat", sans-serif;
-    font-size: 18px;
-    color: #1e90ff;
-}
-
-a:hover{
-color: #f5a623;
-}
-
 .main-section{
 text-align: left;
 }
 
-.lineas{
-    height: 3px;
-    width: 100%;
-    background-color: #f5a623;
-    border: none;
+.contenido {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: center; /* centra en horizontal */
+    gap: 3rem;             /* separación entre párrafo y foto */
+    padding: 2rem;
+    flex-wrap: wrap;       /* permite que en pantallas pequeñas se apilen */
 }
 
-.titulo{
-    max-width: 800px;
-    margin: 0%;
-    text-align: center;
-    padding: 2% 0% 0% 2%;
-    font-size: 25px;
-    font-family: "Oswald", sans-serif;
-    color:#1e90ff ;
-}
-.contenido{
-    display: flex;
-    text-align: center;
-    gap: 2%;
-    padding: 2%;
+.subtitulo {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.3rem;
+    color: #555;
+    margin-top: 0.5rem;
+    font-weight: 400;
 }
 
 .main-section-parrafo{
-    text-align: justify;
-    max-width: 400px;
-    padding: 2% 2% 2% 2%;
+    max-width: 500px;       
     font-family: "Montserrat", sans-serif;
-    font-size: 20px;
+    font-size: 18px;
     color: #333;
+    line-height: 1.6; /* más legible */
+    text-align: justify;
+}
+
+.resaltado {
+    color: #f5a623;
+    font-weight: 600;
 }
 
 .foto-pamela{
-    max-width: 400px;
-    height: 300px;
-    padding: 2% 2% 2% 2%;
-    border-radius: 15%;
+    width: 250px;           /* tamaño más equilibrado */
+    height: auto;           /* mantiene proporción natural */
+    border-radius: 15%;     /* mantiene esquinas redondeadas */
+    object-fit: cover;      /* recorta si sobra espacio sin deformar */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* sombra elegante */
+    border: 3px solid #fff; /* borde blanco para resaltar */
+    margin-top: 0.5rem;
 }
 
 
-.footer{
-    display: flex;
-    justify-content: center;
+@media (max-width: 768px) {
+    .contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-section-parrafo {
+        max-width: 90%;
+        font-size: 16px;
+    }
+
+    .foto-pamela {
+        width: 180px;   /* más chica aún en mobile */
+    }
 }
+

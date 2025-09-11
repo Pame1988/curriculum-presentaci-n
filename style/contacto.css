@@ -1,79 +1,46 @@
-.body{
-    background-color: #fafafa;
-}
-
-.header{
-    padding: 2% 0% 0% 2%;
-}
-.header-nav-lista-links{
+.contacto-tarjetas {
     display: flex;
-    justify-content: left;
-    gap: 5%;
-    list-style: none;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 400px;
 }
 
-.links{
-    text-decoration: none;
-    font-family: "Montserrat", sans-serif;
-    font-size: 18px;
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contacto-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.contacto-item i {
     color: #1e90ff;
 }
 
-a:hover{
-color: #f5a623;
-}
-
-.lineas{
-    height: 3px;
-    width: 100%;
-    background-color: #f5a623;
-    border: none;
-}
-
-.titulo-con-lineas{
-    max-width: 800px;
-    margin: 0%;
-    text-align: center;
-    padding: 2% 0% 0% 2%;
-    font-size: 25px;
-    font-family: "Oswald", sans-serif;
-    color:#1e90ff;
-}
-
-.links-imagenes{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.linkedin{
-    width: 5%;
-    height: auto;
-}
-
-.wp{
-    width: 5%;
-    height: auto;
-}
-
-.mapa{
-    width: 5%;
-    height: auto;
-}
-
-.github{
-    width: 5%;
-    height: auto;
-}
-
-.direccion{
+.contacto-item a {
     font-family: "Montserrat", sans-serif;
     font-size: 18px;
-    color: #1e90ff; 
+    color: #1e90ff;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-.footer{
-    display: flex;
-    justify-content: center;
+.contacto-item a:hover {
+    color: #f5a623;
 }
 
+.direccion {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+}

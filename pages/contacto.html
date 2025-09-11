@@ -5,40 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="/style/contacto.css">
+    <link rel="stylesheet" href="/style/global.css">
     <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
     <title>Contacto</title>
 </head>
-<body>
-    <header>
+<body class="body">
+    <header class="header">
         <nav class="header-nav">
-            <ul class="header-nav-lista-links">
+        <ul class="header-nav-lista-links">
             <li class="lista-links-información"><a href="../index.html" class="links"><strong>Sobre mi</strong></a></li>
             <li class="lista-links-información"><a href="formacion.html"class="links"><strong>Formación</strong></a></li>
             <li class="lista-links-información"><a href="experiencia-laboral.html"class="links"><strong>Experiencia laboral</strong></a></li>
             <li class="lista-links-información"><a href="contacto.html"class="links"><strong>Contacto</strong></a></li>
         </ul>
+        </nav>
     </header>
-    <main>
-        <div class="titulo-con-lineas">
-        <hr class="lineas">
-        <h1 class="main-titulo"><Strong>Contacto</Strong></h1>
-        <hr class="lineas">
+    <main class="main">
+        <div class="titulo">
+            <hr class="lineas">
+            <h1 class="main-titulo"><strong>Contacto</strong></h1>
+            <hr class="lineas">
         </div>
-        <div class="links-imagenes">
-            <img src="/assets/linkedin.png" alt="Icono linkedin" class="linkedin">
-        <a href="https://www.linkedin.com/in/pamela-rigo-477ba6121/" target="_blank" class="links">Linkedin</a>
-        </div>
-        <div class="links-imagenes">
-            <img src="/assets/github.png" alt="Icono github" class="github">
-            <a href="https://github.com/Pame1988" target="_blank" class="links">Github</a>
-        </div>
-        <div class="links-imagenes">
-            <img src="/assets/whatapp.png" alt="Icono whattapp" class="wp">
-            <a href="https://wa.me/549332915521059" target="_blank" class="links">whatsapp</a>
-        </div>
-        <div class="links-imagenes">
-        <img src="/assets/mapa.png" alt="Icono mapa" class="mapa"><p class="direccion">Colón 1175 - San Pedro - Buenos Aires</p>
-        </div>
+        <section class="contacto-tarjetas">
+            <div class="contacto-item">
+                <i class="fa-brands fa-linkedin fa-2x"></i>
+                <a href="https://www.linkedin.com/in/pamela-rigo-477ba6121/" target="_blank" class="links">LinkedIn</a>
+            </div>
+
+            <div class="contacto-item">
+                <i class="fa-brands fa-github fa-2x"></i>
+                <a href="https://github.com/Pame1988" target="_blank" class="links">GitHub</a>
+            </div>
+
+            <div class="contacto-item">
+                <i class="fa-brands fa-whatsapp fa-2x"></i>
+                <a href="https://wa.me/549332915521059" target="_blank" class="links">WhatsApp</a>
+            </div>
+
+            <div class="contacto-item">
+                <i class="fa-solid fa-location-dot fa-2x"></i>
+                <p class="direccion">Colón 1175 - San Pedro - Buenos Aires</p>
+            </div>
+        </section>
         <hr class="lineas">
     <footer class="footer">
         <p class="footer-parrafo">© 2025 Pamela Rigo</p>
