@@ -49,6 +49,7 @@ text-align: left;
     .contenido {
         flex-direction: column;
         text-align: center;
+        gap: 1.5rem;
     }
 
     .main-section-parrafo {

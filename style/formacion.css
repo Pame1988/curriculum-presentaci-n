@@ -35,3 +35,9 @@
     font-weight: bold;
 }
 
+@media (max-width: 768px) {
+    .main-lista {
+        padding-left: 1rem;
+        gap: 15px;
+    }
+}
